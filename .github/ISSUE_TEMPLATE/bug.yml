@@ -129,6 +129,7 @@ body:
         - Show Peek Indicator on Tabs
         - Hide Link Address
         - Split TLS ClientHello
+        - Block Ads with uBlock Origin
         - Patches pane in Settings
         - Installing, updating or restoring
         - Not sure
